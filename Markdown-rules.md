@@ -1,9 +1,8 @@
 - Avoid inline links on pages with many links, to make it pretty to read also from a text editor;
   the README.md file is an example, with a comment below (invisible once processed) as reference.
 
-- Surround URLs in markdown with `<` and `>`: [GitHub flavored markdown][1] parser
-  replaces the URL with a link without them, it's not standard, the standard is using `&gt;` and `&lt;`,
-  which should work everywhere.
+- Surround URLs in with `<` and `>` (`&gt;` and `&lt;` in HTML): [GitHub flavored markdown][1] parser
+  processes the URL as a link even without them, which it's not standard; adding them should work everywhere.
 
 - Don't use too many nested list items,
   a H3 heading or greater for the first level helps to keep it more readable.
