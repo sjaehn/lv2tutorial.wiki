@@ -9,7 +9,7 @@
   a H3 heading or greater for the first level helps to keep it more readable.
   It seems that if the indentation is not large enough (say 4 spaces instead 2),
   it gets ignored by some parsers.
-  Anyway, using [EditorConfig][2] the indentation is 4 spaces also for markdown.
+  Anyway, using [[EditorConfig]] the indentation is 4 spaces also for markdown.
 
 - When using code blocks (not inline, the multi line ones with 3 back ticks),
   keep one empty line before and after it, even if inside a list;
@@ -21,5 +21,4 @@
 
 
 [1]: https://github.github.com/gfm/
-[2]: EditorConfig
-[3]: docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks
+[2]: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks
