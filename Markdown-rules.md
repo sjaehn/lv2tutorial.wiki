@@ -21,5 +21,5 @@
 
 
 [1]: https://github.github.com/gfm/
-[2]: EditorConfig.md
+[2]: EditorConfig
 [3]: docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks
